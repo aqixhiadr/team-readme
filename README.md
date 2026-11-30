@@ -12,6 +12,14 @@ We are Grade 9 students from PSHS-SRC in KC.
 |Aqixhia Denise G. Ruslin|Owner|https://github.com/aqixhiadr| 
 |Juner Cynean E. Santos|Collaborator|https://github.com/jcesantos30|
 
+## Meeting Schedule
+
+|Day      |Time             |
+|---------|-----------------|
+|Friday   |4:00 PM – 5:00 PM|
+|Saturday |4:00 PM – 5:00 PM|
+|Sunday   |3:00 PM – 4:00 PM|
+
 ## Contact
 
 Ask us questions through the Issues tab.
