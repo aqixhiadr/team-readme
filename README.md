@@ -1,5 +1,16 @@
 # OUIIA
 
+## Table of Contents
+
+- [About](#about)
+- [Members](#members)
+- [Tools We Use](#tools-we-use)
+- [Meeting Schedule](#meeting-schedule)
+- [Contact](#contact)
+- [Learning Goals](#learning-goals)
+
+
+
 ## About
 
 We are from Computer Science 3, Section 9 Potassium, under the instruction of Sir. Kyle Enorio.
