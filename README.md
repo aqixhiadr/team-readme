@@ -3,6 +3,7 @@
 ## About
 
 We are from Computer Science 3, Section 9 Potassium, under the instruction of Sir. Kyle Enorio.
+We are Grade 9 students from PSHS-SRC in KC.
 
 ## Members
 
