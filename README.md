@@ -2,7 +2,7 @@
 
 ## About
 
-This repository is for our branching and merge conflict activity.
+We are from Computer Science 3, Section 9 Potassium, under the instruction of Sir. Kyle Enorio.
 
 ## Members
 
