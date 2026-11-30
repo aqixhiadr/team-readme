@@ -2,7 +2,7 @@
 
 ## About
 
-This repository is for our branching and merge conflict activity.
+We are Grade 9 students from PSHS-SRC in KC.
 
 ## Members
 
